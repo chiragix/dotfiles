@@ -40,6 +40,7 @@ return {
 			sh = { "shfmt" },
 			yaml = { "prettierd" },
 			markdown = { "prettierd", "injected" },
+			go = { "goimports", "gofumpt" },
 		},
 
 		formatters = {
