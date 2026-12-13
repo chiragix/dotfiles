@@ -9,8 +9,6 @@ return {
 
 		lint.linters_by_ft = {
 			bash = { "shellcheck" },
-			c = { "clangd" },
-			cpp = { "clangd" },
 			css = { "biomejs" },
 			javascript = { "biomejs" },
 			javascriptreact = { "biomejs" },
@@ -21,7 +19,7 @@ return {
 			sh = { "shellcheck" },
 			typescript = { "biomejs" },
 			typescriptreact = { "biomejs" },
-			yaml = { "yamllint" },
+			-- yaml = { "yamllint" },
 		}
 
 		local lint_augroup = vim.api.nvim_create_augroup("lint", { clear = true })

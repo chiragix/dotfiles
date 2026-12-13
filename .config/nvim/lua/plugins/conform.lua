@@ -28,7 +28,6 @@ return {
 			c = { "clang_format" },
 			cpp = { "clang_format" },
 			python = { "ruff_fix", "ruff_format" },
-
 			javascript = { "biome" },
 			javascriptreact = { "biome" }, -- JSX
 			typescript = { "biome" },
@@ -37,12 +36,9 @@ return {
 			html = { "prettierd" },
 			json = { "biome" },
 			jsonc = { "biome" },
-
 			bash = { "shfmt" },
 			sh = { "shfmt" },
-
 			yaml = { "prettierd" },
-			toml = { "taplo" },
 			markdown = { "prettierd", "injected" },
 		},
 
