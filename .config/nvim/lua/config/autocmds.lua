@@ -1,6 +1,5 @@
 local on_attach = require("utils.lsp").on_attach
 
-
 -- Restore last cursor position when reopening a file
 local last_cursor_group = vim.api.nvim_create_augroup("LastCursorGroup", {})
 vim.api.nvim_create_autocmd("BufReadPost", {
@@ -20,7 +19,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 	group = highlight_yank_group,
 	pattern = "*",
 	callback = function()
-		vim.hl.on_yank({
+		vim.hl.hl_op({
 			higroup = "IncSearch",
 			timeout = 200,
 		})
@@ -42,7 +41,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 	group = lsp_on_attach_group,
 	callback = on_attach,
 })
-
 
 -- custom options for text/markdown files
 local markdown_options = vim.api.nvim_create_augroup("MardownOptions", {})
