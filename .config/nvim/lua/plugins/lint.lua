@@ -19,6 +19,7 @@ return {
 			sh = { "shellcheck" },
 			typescript = { "biomejs" },
 			typescriptreact = { "biomejs" },
+			go = { "golangcilint" },
 			-- yaml = { "yamllint" },
 		}
 
