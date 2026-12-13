@@ -8,6 +8,7 @@ require("servers.jsonls")(capabilities)
 require("servers.lua_ls")(capabilities)
 require("servers.ts_ls")(capabilities)
 require("servers.yamlls")(capabilities)
+require("servers.gopls")(capabilities)
 
 -- Linters & Formatters
 vim.lsp.enable({
@@ -18,4 +19,5 @@ vim.lsp.enable({
 	"lua_ls",
 	"ts_ls",
 	"yamlls",
+	"gopls",
 })
