@@ -4,10 +4,10 @@
 --   > github: https://github.com/microsoft/pyright
 -- ================================================================================================
 
---- @param capabilities table LSP client capabilities (typically from nvim-cmp or similar)
---- @return nil This function doesn't return a value, it configures the LSP server
+--- @param capabilities table -- LSP client capabilities
+--- @return nil -- This function doesn't return a value, it configures the LSP server
 return function(capabilities)
-	vim.lsp.config('basedpyright', {
+	vim.lsp.config("basedpyright", {
 		capabilities = capabilities,
 		settings = {
 			basedpyright = {
